@@ -4,7 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="25e9b133-f4b8-4a85-a38a-371d1af67061" name="Changes" comment="" />
+    <list default="true" id="25e9b133-f4b8-4a85-a38a-371d1af67061" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../RegistrationForm_SpringMVC/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../RegistrationForm_SpringMVC/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../SearchApplication/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../SearchApplication/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../SearchApplication/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../SearchApplication/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../SearchApplication/src/main/java/com/mvc/search/controller/SearchController.java" beforeDir="false" afterPath="$PROJECT_DIR$/../SearchApplication/src/main/java/com/mvc/search/controller/SearchController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../SearchApplication/src/main/webapp/WEB-INF/views/home.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/../SearchApplication/src/main/webapp/WEB-INF/views/home.jsp" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -51,5 +57,16 @@
       <updated>1783315328822</updated>
     </task>
     <servers />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/com/mvc/model/Student.java</url>
+          <line>10</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>

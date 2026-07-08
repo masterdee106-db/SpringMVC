@@ -25,4 +25,6 @@ public RedirectView search(@RequestParam("querybox") String query) {
 
     return redirectView;
 }
+
+
 }

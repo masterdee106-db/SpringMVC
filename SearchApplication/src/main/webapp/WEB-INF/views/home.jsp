@@ -30,7 +30,6 @@
                         Search
                     </button>
                 </div>
-
             </form>
 
         </div>
