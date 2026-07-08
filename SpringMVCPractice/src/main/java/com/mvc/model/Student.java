@@ -14,6 +14,8 @@ private List<String> course;
 private String gender;
 private String studentType;
 
+private Address address;
+
     public String getName() {
         return name;
     }
@@ -62,6 +64,14 @@ private String studentType;
         this.studentType = studentType;
     }
 
+    public Address getAddress() {
+        return address;
+    }
+
+    public void setAddress(Address address) {
+        this.address = address;
+    }
+
     @Override
     public String toString() {
         return "Student{" +
@@ -71,6 +81,7 @@ private String studentType;
                 ", course=" + course +
                 ", gender='" + gender + '\'' +
                 ", studentType='" + studentType + '\'' +
+                ", address=" + address +
                 '}';
     }
 }
