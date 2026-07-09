@@ -6,13 +6,13 @@
 <%@page isELIgnored="false" %>
 <%@taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
 
-<!DOCTYPE html>
-<html>
-<head>
-<meta charset="ISO-8859-1">
-<title>Help Page</title>
-</head>
-<body>
+    <!DOCTYPE html>
+    <html>
+    <head>
+    <meta charset="ISO-8859-1">
+    <title>Help Page</title>
+    </head>
+    <body>
 
 <h1>This is help page</h1>
 <h1>Called by help Controller</h1>
